@@ -1,0 +1,10 @@
+# Exemplo de ACL. Ajuste por dispositivo e usuário.
+user vigia_backend
+ topic readwrite vigia/devices/+/telemetry
+ topic readwrite vigia/devices/+/status
+ topic write vigia/devices/+/commands
+
+user esp32_est001
+ topic write vigia/devices/EST-001/telemetry
+ topic write vigia/devices/EST-001/status
+ topic read vigia/devices/EST-001/commands
